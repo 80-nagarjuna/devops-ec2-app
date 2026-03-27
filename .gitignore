@@ -1,13 +1,11 @@
-# System files
+cat <<EOF > .gitignore
+.ssh/
+.docker/
+*.log
 .bash_history
 .bashrc
 .bash_profile
 .bash_logout
-.docker/
-
-# Logs
-*.log
-
-# Python
 __pycache__/
-*.pyc
+*.pem
+EOF
