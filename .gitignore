@@ -1,7 +1,13 @@
-cat <<EOF > .gitignore
-.ssh/
-*.pem
+# System files
+.bash_history
+.bashrc
+.bash_profile
+.bash_logout
+.docker/
+
+# Logs
 *.log
+
+# Python
 __pycache__/
-.env
-EOF
+*.pyc
